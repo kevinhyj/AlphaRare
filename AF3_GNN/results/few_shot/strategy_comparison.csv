@@ -1,0 +1,6 @@
+Strategy,Val Spearman,Train Spearman,Val Mean
+Strategy2_Frozen,0.324 ± 0.369,-0.077 ± 0.207,0.3238095238095239
+Strategy1_Full,0.317 ± 0.384,0.128 ± 0.310,0.3166666666666667
+Strategy3_Augmented,0.298 ± 0.260,0.071 ± 0.134,0.2976190476190477
+Strategy4_MLP,0.288 ± 0.511,0.021 ± 0.101,0.2880952380952381
+Strategy3_Minimal,0.210 ± 0.486,0.040 ± 0.174,0.20952380952380958

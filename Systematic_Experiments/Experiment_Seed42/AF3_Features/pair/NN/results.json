@@ -1,0 +1,9 @@
+{
+  "train_mean": 0.8482211275314722,
+  "train_std": 0.09971792752042845,
+  "val_mean": -0.29761904761904767,
+  "val_std": 0.31361761600760696,
+  "feature_name": "AF3_Pair",
+  "model_type": "nn",
+  "input_dim": 256
+}

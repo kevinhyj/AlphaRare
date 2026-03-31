@@ -1,0 +1,71 @@
+{
+  "model_name": "TCN_Attention",
+  "model_params": {
+    "input_dim": 1280,
+    "hidden_dim": 128,
+    "num_channels": [
+      128,
+      128
+    ],
+    "kernel_size": 3,
+    "dropout": 0.4,
+    "mlp_dims": [
+      64
+    ]
+  },
+  "training_params": {
+    "n_epochs": 200,
+    "batch_size": 8,
+    "learning_rate": 0.001,
+    "weight_decay": 0.0001,
+    "patience": 30
+  },
+  "fold_results": [
+    {
+      "fold": 1,
+      "train_spearman": 0.8270388615216201,
+      "train_pearson": 0.8201120117650911,
+      "val_spearman": -0.09523809523809526,
+      "val_pearson": -0.13196327742847916,
+      "best_epoch": 43
+    },
+    {
+      "fold": 2,
+      "train_spearman": 0.21970443349753688,
+      "train_pearson": 0.15437652788970607,
+      "val_spearman": 0.4642857142857144,
+      "val_pearson": 0.4114908128300605,
+      "best_epoch": 1
+    },
+    {
+      "fold": 3,
+      "train_spearman": 0.360591133004926,
+      "train_pearson": 0.35707080784833095,
+      "val_spearman": 0.42857142857142866,
+      "val_pearson": 0.18473992837610598,
+      "best_epoch": 4
+    },
+    {
+      "fold": 4,
+      "train_spearman": 0.21379310344827585,
+      "train_pearson": 0.21132557919615086,
+      "val_spearman": 0.0,
+      "val_pearson": -0.13861859149762573,
+      "best_epoch": 1
+    },
+    {
+      "fold": 5,
+      "train_spearman": 0.09458128078817732,
+      "train_pearson": -0.05623123153105655,
+      "val_spearman": 0.5,
+      "val_pearson": 0.4857889660611656,
+      "best_epoch": 1
+    }
+  ],
+  "summary": {
+    "train_mean": 0.34314176245210726,
+    "train_std": 0.25620735580038,
+    "val_mean": 0.2595238095238096,
+    "val_std": 0.25359098963227333
+  }
+}

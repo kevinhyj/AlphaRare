@@ -1,0 +1,8 @@
+Model,Architecture,Parameters,Train Spearman,Val Spearman,Val Mean
+AF3_GNN_2Layer,2-Layer Edge-GNN → Attention Pool → MLP,"666,884",0.055 ± 0.135,0.412 ± 0.390,0.41190476190476205
+AF3_GNN_1Layer,1-Layer Edge-GNN → Attention Pool → MLP,"419,971",0.137 ± 0.055,0.295 ± 0.500,0.29523809523809524
+ESM2_Single + NN (Mean Pooling),Mean Pooling → MLP,~378K,0.739 ± 0.046,0.262 ± 0.300,0.262
+TCN + Attention (ESM2 Sequence),TCN → Attention Pool → MLP,"369,538",0.343 ± 0.256,0.260 ± 0.254,0.26
+BiGRU + Attention (ESM2 Sequence),BiGRU → Attention Pool → MLP,"378,882",0.320 ± 0.243,0.217 ± 0.266,0.217
+AF3_Single + NN (Mean Pooling),Mean Pooling → MLP,~160K,0.550 ± 0.165,-0.058 ± 0.319,-0.058
+AF3_Pair (Compressed) + NN,Mean+Max Pooling → MLP,~100K,0.456 ± 0.222,-0.138 ± 0.374,-0.138

@@ -1,0 +1,9 @@
+{
+  "train_mean": 0.7553694581280788,
+  "train_std": 0.08090019867795833,
+  "val_mean": -0.17619047619047623,
+  "val_std": 0.2732810635271674,
+  "feature_name": "AF3_ESM2_Combined",
+  "model_type": "nn",
+  "input_dim": 1920
+}

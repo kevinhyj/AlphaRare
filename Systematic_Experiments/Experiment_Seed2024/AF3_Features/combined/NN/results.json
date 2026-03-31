@@ -1,0 +1,10 @@
+{
+  "train_mean": 0.7140667761357415,
+  "train_std": 0.11024620161272594,
+  "val_mean": -0.03333333333333334,
+  "val_std": 0.15103572883003533,
+  "feature_name": "AF3_Combined",
+  "model_type": "nn",
+  "input_dim": 640,
+  "random_seed": 2024
+}

@@ -1,0 +1,22 @@
+{
+  "seed": 123,
+  "gpu": 1,
+  "mean_rho": 0.6190476190476192,
+  "within_seed_std": 0.2140210005166118,
+  "fold_rhos": [
+    0.8095238095238096,
+    0.21428571428571433,
+    0.7857142857142859,
+    0.642857142857143,
+    0.642857142857143
+  ],
+  "config": {
+    "num_esm2_layers": 8,
+    "esm2_dim": 1280,
+    "edge_dim": 128,
+    "hidden_dim": 256,
+    "num_gnn_layers": 2,
+    "dropout": 0.3,
+    "use_scalar_mix": true
+  }
+}

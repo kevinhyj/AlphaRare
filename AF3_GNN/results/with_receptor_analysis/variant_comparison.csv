@@ -1,0 +1,4 @@
+variant,mean_rho_mean,mean_rho_std,mean_rho_min,mean_rho_max,node_dim_first
+af3_single_only,0.5095,0.1995,0.2905,0.681,384
+esm2_af3_combined,0.4952,0.0743,0.4357,0.5786,1664
+esm2_only,0.4508,0.0779,0.3619,0.5071,1280

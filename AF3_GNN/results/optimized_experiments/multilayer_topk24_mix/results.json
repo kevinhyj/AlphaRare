@@ -1,0 +1,24 @@
+{
+  "config": {
+    "data_path": "data/multilayer_topk24_graph.pkl",
+    "use_scalar_mix": true,
+    "num_esm2_layers": 8,
+    "is_multilayer": true,
+    "is_sparse": true,
+    "hidden_dim": 256,
+    "num_gnn_layers": 2,
+    "dropout": 0.3,
+    "batch_size": 8,
+    "lr": 0.001,
+    "num_params": 912525
+  },
+  "mean_val_rho": 0.5214285714285716,
+  "std_val_rho": 0.29846546308251687,
+  "fold_rhos": [
+    0.07142857142857144,
+    0.8571428571428573,
+    0.3214285714285715,
+    0.5357142857142858,
+    0.8214285714285715
+  ]
+}

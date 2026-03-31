@@ -1,0 +1,24 @@
+{
+  "config": {
+    "data_path": "data/multilayer_topk16_graph.pkl",
+    "use_scalar_mix": true,
+    "num_esm2_layers": 8,
+    "is_multilayer": true,
+    "is_sparse": true,
+    "hidden_dim": 256,
+    "num_gnn_layers": 2,
+    "dropout": 0.3,
+    "batch_size": 8,
+    "lr": 0.001,
+    "num_params": 912525
+  },
+  "mean_val_rho": 0.6547619047619048,
+  "std_val_rho": 0.29431499314976084,
+  "fold_rhos": [
+    0.30952380952380953,
+    1.0,
+    1.0,
+    0.39285714285714296,
+    0.5714285714285715
+  ]
+}

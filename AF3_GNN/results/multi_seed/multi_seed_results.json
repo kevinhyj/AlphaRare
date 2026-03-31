@@ -1,0 +1,295 @@
+{
+  "seeds": [
+    42,
+    2024,
+    123,
+    456,
+    789
+  ],
+  "results": {
+    "1-Layer": [
+      {
+        "train_mean": -0.15830322933771207,
+        "train_std": 0.10269327940224261,
+        "val_mean": 0.49523809523809537,
+        "val_std": 0.2777256186857389,
+        "fold_results": [
+          {
+            "train_spearman": -0.24028461959496444,
+            "val_spearman": 0.04761904761904763
+          },
+          {
+            "train_spearman": -0.17881773399014775,
+            "val_spearman": 0.4642857142857144
+          },
+          {
+            "train_spearman": -0.2571428571428571,
+            "val_spearman": 0.8928571428571429
+          },
+          {
+            "train_spearman": -0.14581280788177337,
+            "val_spearman": 0.42857142857142866
+          },
+          {
+            "train_spearman": 0.030541871921182254,
+            "val_spearman": 0.642857142857143
+          }
+        ]
+      },
+      {
+        "train_mean": 0.09717569786535304,
+        "train_std": 0.23523909242391167,
+        "val_mean": 0.2928571428571429,
+        "val_std": 0.34875873187810585,
+        "fold_results": [
+          {
+            "train_spearman": 0.1395730706075534,
+            "val_spearman": 0.5000000000000001
+          },
+          {
+            "train_spearman": 0.028571428571428564,
+            "val_spearman": 0.21428571428571433
+          },
+          {
+            "train_spearman": 0.39852216748768465,
+            "val_spearman": 0.5714285714285715
+          },
+          {
+            "train_spearman": -0.3064039408866994,
+            "val_spearman": 0.5357142857142858
+          },
+          {
+            "train_spearman": 0.225615763546798,
+            "val_spearman": -0.3571428571428572
+          }
+        ]
+      },
+      {
+        "train_mean": -0.18230979748221127,
+        "train_std": 0.16349501330336527,
+        "val_mean": 0.300387855352244,
+        "val_std": 0.24585425829091026,
+        "fold_results": [
+          {
+            "train_spearman": -0.3470169677066229,
+            "val_spearman": 0.2142857142857143
+          },
+          {
+            "train_spearman": -0.24039408866995068,
+            "val_spearman": 0.5357142857142858
+          },
+          {
+            "train_spearman": -0.019211822660098517,
+            "val_spearman": 0.21622499104693418
+          },
+          {
+            "train_spearman": -0.3458128078817733,
+            "val_spearman": -0.07142857142857144
+          },
+          {
+            "train_spearman": 0.04088669950738915,
+            "val_spearman": 0.6071428571428572
+          }
+        ]
+      },
+      {
+        "train_mean": -0.07296113847837984,
+        "train_std": 0.16159194362938933,
+        "val_mean": 0.17142857142857146,
+        "val_std": 0.5226502322836206,
+        "fold_results": [
+          {
+            "train_spearman": -0.15544608648056923,
+            "val_spearman": 0.7142857142857144
+          },
+          {
+            "train_spearman": 0.10246305418719209,
+            "val_spearman": -0.8214285714285715
+          },
+          {
+            "train_spearman": 0.07142857142857141,
+            "val_spearman": 0.42857142857142866
+          },
+          {
+            "train_spearman": -0.04334975369458127,
+            "val_spearman": 0.28571428571428575
+          },
+          {
+            "train_spearman": -0.33990147783251223,
+            "val_spearman": 0.25
+          }
+        ]
+      },
+      {
+        "train_mean": -0.05034482758620691,
+        "train_std": 0.12917244347524187,
+        "val_mean": 0.4142857142857143,
+        "val_std": 0.2697315369785601,
+        "fold_results": [
+          {
+            "train_spearman": -0.26108374384236455,
+            "val_spearman": 0.28571428571428575
+          },
+          {
+            "train_spearman": -0.13004926108374382,
+            "val_spearman": 0.0
+          },
+          {
+            "train_spearman": 0.02068965517241379,
+            "val_spearman": 0.5
+          },
+          {
+            "train_spearman": 0.10147783251231525,
+            "val_spearman": 0.8214285714285715
+          },
+          {
+            "train_spearman": 0.017241379310344827,
+            "val_spearman": 0.4642857142857144
+          }
+        ]
+      }
+    ],
+    "2-Layer": [
+      {
+        "train_mean": -0.03272030651340998,
+        "train_std": 0.30670332180611987,
+        "val_mean": 0.3857142857142858,
+        "val_std": 0.502747552993365,
+        "fold_results": [
+          {
+            "train_spearman": -0.3404488232074439,
+            "val_spearman": 0.3571428571428572
+          },
+          {
+            "train_spearman": 0.25665024630541866,
+            "val_spearman": -0.5357142857142858
+          },
+          {
+            "train_spearman": 0.08423645320197042,
+            "val_spearman": 0.8571428571428573
+          },
+          {
+            "train_spearman": 0.28768472906403936,
+            "val_spearman": 0.42857142857142866
+          },
+          {
+            "train_spearman": -0.45172413793103444,
+            "val_spearman": 0.8214285714285715
+          }
+        ]
+      },
+      {
+        "train_mean": 0.13805145046524356,
+        "train_std": 0.2184164183104934,
+        "val_mean": 0.38809523809523816,
+        "val_std": 0.22906692325344183,
+        "fold_results": [
+          {
+            "train_spearman": 0.21784345922276957,
+            "val_spearman": 0.11904761904761905
+          },
+          {
+            "train_spearman": 0.3231527093596058,
+            "val_spearman": 0.642857142857143
+          },
+          {
+            "train_spearman": -0.06995073891625614,
+            "val_spearman": 0.5
+          },
+          {
+            "train_spearman": -0.16699507389162557,
+            "val_spearman": 0.5714285714285715
+          },
+          {
+            "train_spearman": 0.3862068965517241,
+            "val_spearman": 0.10714285714285716
+          }
+        ]
+      },
+      {
+        "train_mean": -0.08373289545703337,
+        "train_std": 0.09319483295093924,
+        "val_mean": 0.30000000000000004,
+        "val_std": 0.30772370326482884,
+        "fold_results": [
+          {
+            "train_spearman": -0.04871373836891078,
+            "val_spearman": 0.7142857142857144
+          },
+          {
+            "train_spearman": 0.08128078817733987,
+            "val_spearman": 0.5357142857142858
+          },
+          {
+            "train_spearman": -0.12167487684729061,
+            "val_spearman": 0.25
+          },
+          {
+            "train_spearman": -0.15073891625615762,
+            "val_spearman": -0.1785714285714286
+          },
+          {
+            "train_spearman": -0.17881773399014775,
+            "val_spearman": 0.1785714285714286
+          }
+        ]
+      },
+      {
+        "train_mean": -0.14451012588943618,
+        "train_std": 0.2743802443951172,
+        "val_mean": 0.45000000000000007,
+        "val_std": 0.28356333201827444,
+        "fold_results": [
+          {
+            "train_spearman": -0.07279693486590037,
+            "val_spearman": 0.5714285714285715
+          },
+          {
+            "train_spearman": -0.6009852216748767,
+            "val_spearman": 0.0
+          },
+          {
+            "train_spearman": 0.16847290640394083,
+            "val_spearman": 0.5
+          },
+          {
+            "train_spearman": 0.06798029556650244,
+            "val_spearman": 0.3214285714285715
+          },
+          {
+            "train_spearman": -0.2852216748768472,
+            "val_spearman": 0.8571428571428573
+          }
+        ]
+      },
+      {
+        "train_mean": 0.04701696770662289,
+        "train_std": 0.19239413692921872,
+        "val_mean": 0.3761904761904763,
+        "val_std": 0.2606680759222132,
+        "fold_results": [
+          {
+            "train_spearman": 0.3360700602079913,
+            "val_spearman": 0.30952380952380953
+          },
+          {
+            "train_spearman": 0.04679802955665024,
+            "val_spearman": 0.0
+          },
+          {
+            "train_spearman": -0.16206896551724134,
+            "val_spearman": 0.25
+          },
+          {
+            "train_spearman": 0.17241379310344823,
+            "val_spearman": 0.7500000000000002
+          },
+          {
+            "train_spearman": -0.15812807881773394,
+            "val_spearman": 0.5714285714285715
+          }
+        ]
+      }
+    ]
+  }
+}

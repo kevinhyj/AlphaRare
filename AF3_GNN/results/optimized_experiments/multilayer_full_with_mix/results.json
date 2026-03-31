@@ -1,0 +1,24 @@
+{
+  "config": {
+    "data_path": "data/multilayer_full_graph.pkl",
+    "use_scalar_mix": true,
+    "num_esm2_layers": 8,
+    "is_multilayer": true,
+    "is_sparse": false,
+    "hidden_dim": 256,
+    "num_gnn_layers": 2,
+    "dropout": 0.3,
+    "batch_size": 8,
+    "lr": 0.001,
+    "num_params": 912525
+  },
+  "mean_val_rho": 0.4261904761904763,
+  "std_val_rho": 0.39038907274399204,
+  "fold_rhos": [
+    -0.19047619047619052,
+    0.7500000000000002,
+    0.9285714285714288,
+    0.28571428571428575,
+    0.3571428571428572
+  ]
+}

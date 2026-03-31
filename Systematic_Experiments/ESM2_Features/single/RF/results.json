@@ -1,0 +1,10 @@
+{
+  "train_mean": 0.9465462506841817,
+  "train_std": 0.01205952787668226,
+  "val_mean": 0.09047619047619049,
+  "val_std": 0.39716969191056817,
+  "feature_name": "ESM2_Single",
+  "model_type": "rf",
+  "input_dim": 1280,
+  "random_seed": 2024
+}

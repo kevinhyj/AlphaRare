@@ -1,0 +1,9 @@
+{
+  "train_mean": 0.9756321839080458,
+  "train_std": 0.005664048843878583,
+  "val_mean": 0.261904761904762,
+  "val_std": 0.3436333805478703,
+  "feature_name": "ESM2_Single",
+  "model_type": "nn",
+  "input_dim": 1280
+}

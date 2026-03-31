@@ -1,0 +1,4 @@
+Model,Val Mean (across seeds),Val Std (across seeds),Min,Max,Avg Fold Std
+AF3_Single,0.380,0.048,0.300,0.450,0.317
+ESM2,0.413,0.064,0.329,0.486,0.262
+Combined,0.370,0.117,0.243,0.583,0.312

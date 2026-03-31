@@ -1,0 +1,13 @@
+key,rank_42,rank_2024,rank_change
+AF3_ESM2_Single_nn,3,11,-8
+AF3_Combined_nn,12,4,8
+AF3_Pair_nn,11,6,5
+AF3_ESM2_Single_rf,4,8,-4
+AF3_ESM2_Combined_rf,5,9,-4
+AF3_Single_nn,7,3,4
+AF3_Combined_rf,9,12,-3
+AF3_Pair_rf,6,5,1
+AF3_ESM2_Combined_nn,8,7,1
+ESM2_Single_rf,2,2,0
+ESM2_Single_nn,1,1,0
+AF3_Single_rf,10,10,0

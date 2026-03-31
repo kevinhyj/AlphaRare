@@ -1,0 +1,26 @@
+# Graph data (large pickle files)
+**/*.pkl
+
+# Model checkpoints
+**/*.pth
+**/*.pt
+
+# Numpy arrays
+**/*.npy
+
+# Large embedding CSVs
+Candidates_Prediction/candidates_10874_af3_embeddings.csv
+
+# Large per-candidate ESM2 tensors
+Candidates_Prediction/candidates_esm2_pt/
+
+# Training and monitor logs
+**/*.log
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# OS
+.DS_Store

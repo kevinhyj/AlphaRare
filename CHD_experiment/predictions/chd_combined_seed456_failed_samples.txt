@@ -1,0 +1,5 @@
+rank00502_chd_binder_7326_0_SER64	ESM2 (140) 和 Boltz2 (139) 长度不匹配
+rank00565_chd_binder_2192_0_THR68	ESM2 (140) 和 Boltz2 (139) 长度不匹配
+rank01052_chd_binder_6476_1_ILE107	File is not a zip file
+rank01250_chd_binder_8661_0_THR90	ESM2 (148) 和 Boltz2 (147) 长度不匹配
+rank01927_chd_binder_8347_0_THR118	ESM2 (148) 和 Boltz2 (147) 长度不匹配

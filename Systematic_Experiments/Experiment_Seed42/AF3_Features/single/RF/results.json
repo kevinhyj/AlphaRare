@@ -1,0 +1,9 @@
+{
+  "train_mean": 0.9036015325670496,
+  "train_std": 0.03958903957466684,
+  "val_mean": -0.26428571428571435,
+  "val_std": 0.40254293724586776,
+  "feature_name": "AF3_Single",
+  "model_type": "rf",
+  "input_dim": 384
+}

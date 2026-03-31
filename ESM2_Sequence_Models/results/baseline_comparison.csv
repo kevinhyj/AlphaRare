@@ -1,0 +1,4 @@
+Model,Architecture,Parameters,Train Spearman,Val Spearman
+Baseline: ESM2+NN (Mean Pooling),Mean Pooling → MLP,~378K,0.739 ± 0.046,0.262 ± 0.300
+TCN + Attention Pooling,Linear → TCN → Attention → MLP,"369,538",0.343 ± 0.256,0.260 ± 0.254
+BiGRU + Attention Pooling,Linear → BiGRU → Attention → MLP,"378,882",0.320 ± 0.243,0.217 ± 0.266

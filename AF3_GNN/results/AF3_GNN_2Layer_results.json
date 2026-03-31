@@ -1,0 +1,69 @@
+{
+  "model_name": "AF3_GNN_2Layer",
+  "model_params": {
+    "node_dim": 384,
+    "edge_dim": 128,
+    "hidden_dim": 256,
+    "num_gnn_layers": 2,
+    "dropout": 0.4,
+    "mlp_dims": [
+      128,
+      64
+    ]
+  },
+  "training_params": {
+    "n_epochs": 200,
+    "batch_size": 4,
+    "learning_rate": 0.0005,
+    "weight_decay": 0.0001,
+    "patience": 30
+  },
+  "fold_results": [
+    {
+      "fold": 1,
+      "train_spearman": 0.24247400109469072,
+      "train_pearson": 0.2192539983661089,
+      "val_spearman": -0.04761904761904763,
+      "val_pearson": -0.3552170648161036,
+      "best_epoch": 9
+    },
+    {
+      "fold": 2,
+      "train_spearman": 0.020197044334975364,
+      "train_pearson": 0.09929035949412397,
+      "val_spearman": 0.03571428571428572,
+      "val_pearson": -0.6085071030696845,
+      "best_epoch": 3
+    },
+    {
+      "fold": 3,
+      "train_spearman": 0.12118226600985219,
+      "train_pearson": 0.12179553306073124,
+      "val_spearman": 0.7857142857142859,
+      "val_pearson": 0.6286547379597371,
+      "best_epoch": 25
+    },
+    {
+      "fold": 4,
+      "train_spearman": -0.1679802955665024,
+      "train_pearson": -0.08961225097163258,
+      "val_spearman": 0.3571428571428572,
+      "val_pearson": 0.24097121161162477,
+      "best_epoch": 2
+    },
+    {
+      "fold": 5,
+      "train_spearman": 0.06059113300492609,
+      "train_pearson": 0.07375636665250891,
+      "val_spearman": 0.9285714285714288,
+      "val_pearson": 0.827235230043513,
+      "best_epoch": 10
+    }
+  ],
+  "summary": {
+    "train_mean": 0.055292829775588394,
+    "train_std": 0.13452797729579435,
+    "val_mean": 0.41190476190476205,
+    "val_std": 0.3904761904761906
+  }
+}
