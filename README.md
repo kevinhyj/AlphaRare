@@ -1,3 +1,6 @@
+*(Conceptual visualization of the sparse graph network)*
+![Concept Diagram](assets/concept_diagram.png)
+
 # Sparse Edge-Conditioned GNN for Protein Activity Prediction
 
 A general framework for predicting protein variant activity from a **small experimental dataset** (tens of labelled samples). The method fuses pre-trained sequence embeddings (ESM2) with predicted structural pair embeddings (AlphaFold3) in a sparse edge-conditioned graph neural network.
@@ -48,8 +51,7 @@ ESM2 layer 32 (N × 1280)          AF3 pair embeddings (N × N × 128)
 ```
 </details>
 
-*(Conceptual visualization of the sparse graph network)*
-![Concept Diagram](assets/concept_diagram.png)
+
 
 Training uses 5-fold cross-validation with early stopping and is evaluated by Spearman ρ between predicted and measured activity values.
 
