@@ -7,9 +7,13 @@
 
 # Numpy arrays
 **/*.npy
+**/*.npz
 
 # Large embedding CSVs
 Candidates_Prediction/candidates_10874_af3_embeddings.csv
+CHD_experiment/CHD_interface_mutations_parallel.csv
+CHD_experiment/predictions/
+CHD_experiment/predictions_42_backup/
 
 # Large per-candidate ESM2 tensors
 Candidates_Prediction/candidates_esm2_pt/
